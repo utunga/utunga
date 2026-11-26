@@ -6,7 +6,7 @@ Formerly, runtime agentic governance at Churprimo and before that a Senior Machi
 
 Previously, founding CTO at NY financial research company [CreditSights](https://creditsights.com) (acquired 2020), and founding CTO of the Wellington AI startup [Chatterize](http://speakia.app) (acquired 2022). In 2020, I was a co-founder of the open source Resilience App and the related [Faction Cooperative](https://github.com/factn).
 
-My first AI startup was in 2010 [lol](https://github.com/utunga/hashmapd) ;-)
+My first AI startup was all the way back in 2010 [open sourced here](https://github.com/utunga/hashmapd) 
 
 - 🔭 Currently working on
 
