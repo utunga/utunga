@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm an AI engineer currently working on local AI agents and agentic governance at Cyborg Garden.
+I'm a Tech Lead and AI engineer currently working on local AI agents and agentic governance at Cyborg Garden.
 
 Formerly, runtime agentic governance at Churprimo and before that a Senior Machine Learning Engineer at [Te Hiku Media](https://github.com/TeHikuMedia/) an Iwi led project building foundation speech, language, and synthesis models for indigenous languages.  
 
